@@ -1,5 +1,7 @@
 ```groovy
 repositories {
+    mavenCentral() // Only for configs
+
     maven {
         url = uri("https://repo.repsy.io/mvn/command17/modrepo")
     }
