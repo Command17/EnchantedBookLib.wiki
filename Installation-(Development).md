@@ -14,6 +14,7 @@ dependencies {
 
     // NeoForge
     modImplementation "com.github.command17:enchantedbooklib:${enchantedbooklib_version}+mc${project.minecraft_version}-neoforge"
+    forgeDependencies "blue.endless:jankson:1.2.3" // this needs to be added for your mod not to crash when using configs
 
     // Fabric
     modImplementation "com.github.command17:enchantedbooklib:${enchantedbooklib_version}+mc${project.minecraft_version}-fabric"
