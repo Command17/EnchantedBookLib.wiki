@@ -1,11 +1,7 @@
 ```groovy
 repositories {
     maven {
-        url = uri("https://maven.pkg.github.com/Command17/EnchantedBookLib")
-        credentials {
-            username = "YourGithubUsernameHere"
-            password = System.getenv("GITHUB_PKG_TOKEN") // Make sure to create an env variable with your GitHub (Packages) token
-        }
+        url = uri("https://repo.repsy.io/mvn/command17/modrepo")
     }
 }
 ```
