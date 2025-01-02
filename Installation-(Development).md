@@ -10,15 +10,15 @@ repositories {
 
 ```groovy
 dependencies {
-    // Replace ${enchantedbooklib_version} with your wanted version and ${project.minecraft_version} with your minecraft version
+    // Replace ENCHANTEDBOOKLIB_VERSION with your wanted version.
     // Common
-    modImplementation "com.github.command17:enchantedbooklib:${enchantedbooklib_version}+mc${project.minecraft_version}-common"
+    modImplementation "com.github.command17:enchantedbooklib:ENCHANTEDBOOKLIB_VERSION-common"
 
     // NeoForge
-    modImplementation "com.github.command17:enchantedbooklib:${enchantedbooklib_version}+mc${project.minecraft_version}-neoforge"
+    modImplementation "com.github.command17:enchantedbooklib:ENCHANTEDBOOKLIB_VERSION-neoforge"
     forgeDependencies "blue.endless:jankson:1.2.3" // this needs to be added for your mod not to crash when using configs
 
     // Fabric
-    modImplementation "com.github.command17:enchantedbooklib:${enchantedbooklib_version}+mc${project.minecraft_version}-fabric"
+    modImplementation "com.github.command17:enchantedbooklib:ENCHANTEDBOOKLIB_VERSION-fabric"
 }
 ```
