@@ -55,7 +55,7 @@ EventManager.registerListener(YourEvents::onSomeEvent)
 
 ### Using a Consumer
 
-If don't want to do aynthing from above, you call still use Consumers by just calling `EventManager#registerListener`, like this:
+If don't want to do aynthing from above, you call still use Consumers by just calling `EventManager#registerListener`:
 ```java
 EventManager.registerListener(SomeEvent.class, (event) -> {
     // Do something
