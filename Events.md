@@ -13,10 +13,7 @@ To register listeners for events you use the `EventManager` class, it has 3 ways
 
 ### Using annotated class methods
 
-To register all annotated methods as a event listener you need to call `EventManager#registerListeners`
-
-Here's an example:
-
+To register all annotated methods as a event listener you need to call `EventManager#registerListeners`:
 ```java
 /* With static */
 public class YourEvents {
@@ -44,9 +41,7 @@ EventManager.registerListeners(new YourEvents())
 
 ### Using class methods
 
-If you don't want to annotate your methods you can use `EventManager#registerListener`
-
-Here's an example:
+If you don't want to annotate your methods you can use `EventManager#registerListener`:
 ```java
 public class YourEvents {
     public static void onSomeEvent(SomeEvent event) {
@@ -60,7 +55,7 @@ EventManager.registerListener(YourEvents::onSomeEvent)
 
 ### Using a Consumer
 
-If don't want to do aynthing from above, you call still use Consumers, like this:
+If don't want to do aynthing from above, you call still use Consumers by just calling `EventManager#registerListener`, like this:
 ```java
 EventManager.registerListener(SomeEvent.class, (event) -> {
     // Do something
