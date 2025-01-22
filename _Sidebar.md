@@ -1,3 +1,6 @@
+# Non Development:
+- [Home](https://github.com/Command17/EnchantedBookLib/wiki)
+
 # Development:
 - [Installation (Development)](https://github.com/Command17/EnchantedBookLib/wiki/Installation-(Development))
 - [Events](https://github.com/Command17/EnchantedBookLib/wiki/Events)
