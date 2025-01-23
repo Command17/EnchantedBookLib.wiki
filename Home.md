@@ -2,10 +2,15 @@ Welcome to the EnchantedBookLib wiki!
 
 This wiki is still WIP.
 
-## Development:
-- [Installation (Development)](https://github.com/Command17/EnchantedBookLib/wiki/Installation-(Development))
-- [Events](https://github.com/Command17/EnchantedBookLib/wiki/Events)
-    - [Registering Listeners](https://github.com/Command17/EnchantedBookLib/wiki/Events#registering-listeners)
-    - [Canceling Events](https://github.com/Command17/EnchantedBookLib/wiki/Events#canceling-events)
-    - [Creating Custom Events](https://github.com/Command17/EnchantedBookLib/wiki/Events#creating-custom-events)
+## Supported Versions
+
+> [!NOTE]
+> EnchantedBookLib Version may not be the latest version.
+
+|Minecraft Version|EnchantedBookLib Version|Status|
+|-|-|-|
+|1.21.4|0.1.2-build.a1|Maintained and Updated
+|1.21.2-1.21.3|None|Skipped|
+|1.21.1|0.1.2|Maintained and Updated
+|1.20.x and below|None|Never|
 
