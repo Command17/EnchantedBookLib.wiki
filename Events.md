@@ -1,7 +1,7 @@
 TODO for this page:
 - [ ] explain what they are
 - [X] registering events
-- [ ] creating custom events
+- [X] creating custom events
 - [ ] firing events
 
 ## Registering Listeners
@@ -60,5 +60,28 @@ If don't want to do aynthing from above, you call still use Consumers by just ca
 EventManager.registerListener(SomeEvent.class, (event) -> {
     // Do something
 })
+```
+
+## Canceling Events
+
+If an event implements the `ICancelableEvent`, you are able to cancel it using `ICancelableEvent#setCanceled` or `ICancelableEvent#cancel`
+and if you want to know if an event is canceled you can just call `ICancelableEvent#isCanceled`.
+
+## Creating Custom Events
+
+Events are just classes (as you might have guest), so to make a custom event just extend the `Event` class:
+```java
+public class YourCustomEvent extends Event {
+    // Some stuff here
+    // Maybe an constructor...?
+}
+```
+
+And if you want your event to be cancelable, you need to implement the `ICancelableEvent` interface:
+```java
+public class YourCustomEvent extends Event implements ICancelableEvent {
+    // Some stuff here
+    // Maybe an constructor...?
+}
 ```
 
