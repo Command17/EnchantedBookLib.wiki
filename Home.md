@@ -2,4 +2,10 @@ Welcome to the EnchantedBookLib wiki!
 
 This wiki is still WIP.
 
+## Development:
+- [Installation (Development)](https://github.com/Command17/EnchantedBookLib/wiki/Installation-(Development))
+- [Events](https://github.com/Command17/EnchantedBookLib/wiki/Events)
+    - [Registering Listeners](https://github.com/Command17/EnchantedBookLib/wiki/Events#registering-listeners)
+    - [Canceling Events](https://github.com/Command17/EnchantedBookLib/wiki/Events#canceling-events)
+    - [Creating Custom Events](https://github.com/Command17/EnchantedBookLib/wiki/Events#creating-custom-events)
 
