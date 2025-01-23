@@ -1,6 +1,9 @@
 Welcome to the EnchantedBookLib wiki!
 
-This wiki is still WIP.
+> [!NOTE]
+> This wiki is still WIP
+
+Please take a look at the sidebar 😄!
 
 ## Supported Versions
 
