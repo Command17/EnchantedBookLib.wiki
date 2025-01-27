@@ -81,7 +81,7 @@ And if you want your event to be cancelable, you need to implement the `ICancela
 ```java
 public class YourCustomEvent extends Event implements ICancelableEvent {
     // Some stuff here
-    // Maybe an constructor...?
+    // Maybe a constructor...?
 }
 ```
 
