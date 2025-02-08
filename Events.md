@@ -2,7 +2,7 @@ TODO for this page:
 - [ ] explain what they are
 - [X] registering events
 - [X] creating custom events
-- [ ] firing events
+- [X] firing events
 
 ## Registering Listeners
 
@@ -13,7 +13,7 @@ To register listeners for events you use the `EventManager` class, it has 3 ways
 
 ### Using Annotated Class Methods
 
-To register all annotated methods as a event listener you need to call `EventManager#registerListeners`:
+When you have a ModEvents class or something similar, you might want register all methods as a event listener. For that you need to annotate every wanted listener with `@EventListener` and after that you still need to register them by calling `EventManager#registerListeners`:
 ```java
 /* With static */
 public class YourEvents {
@@ -24,7 +24,7 @@ public class YourEvents {
 }
 
 // In another class
-EventManager.registerListeners(YourEvents.class)
+EventManager.registerListeners(YourEvents.class);
 ```
 ```java
 /* Without static */
@@ -36,12 +36,12 @@ public class YourEvents {
 }
 
 // In another class
-EventManager.registerListeners(new YourEvents())
+EventManager.registerListeners(new YourEvents());
 ```
 
 ### Using Class Methods
 
-If you don't want to annotate your methods you can use `EventManager#registerListener`:
+If you want to register an event listener but don't want to annotate them, you can use `EventManager#registerListener`:
 ```java
 public class YourEvents {
     public static void onSomeEvent(SomeEvent event) {
@@ -50,16 +50,16 @@ public class YourEvents {
 }
 
 // In another class
-EventManager.registerListener(YourEvents::onSomeEvent)
+EventManager.registerListener(YourEvents::onSomeEvent);
 ```
 
 ### Using A Consumer
 
-If don't want to do aynthing from above, you call still use Consumers by just calling `EventManager#registerListener`:
+When just want to listen to an event without using a method, you call still use Consumers by just calling `EventManager#registerListener`:
 ```java
 EventManager.registerListener(SomeEvent.class, (event) -> {
     // Do something
-})
+});
 ```
 
 ## Canceling Events
@@ -77,11 +77,22 @@ public class YourCustomEvent extends Event {
 }
 ```
 
-And if you want your event to be cancelable, you need to implement the `ICancelableEvent` interface:
+...and if you want your event to be cancelable, you need to implement the `ICancelableEvent` interface:
 ```java
 public class YourCustomEvent extends Event implements ICancelableEvent {
     // Some stuff here
     // Maybe a constructor...?
 }
+```
+
+# Firing Events
+
+After creating an event, you can fire it by using `EventManager#invoke`:
+
+```java
+EventManager.invoke(new SomeEvent());
+// Or
+var someEvent = new SomeEvent();
+EventManager.invoke(someEvent);
 ```
 
