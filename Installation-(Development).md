@@ -1,3 +1,4 @@
+Add this to your `repositories` block in your `build.gradle`:
 ```groovy
 repositories {
     mavenCentral() // Only for configs
@@ -8,6 +9,7 @@ repositories {
 }
 ```
 
+Add this to your `dependencies` block in your `build.gradle`:
 ```groovy
 dependencies {
     // Replace ENCHANTEDBOOKLIB_VERSION with your wanted version.
