@@ -1,8 +1,6 @@
-TODO for this page:
-- [ ] explain what they are
-- [X] registering events
-- [X] creating custom events
-- [X] firing events
+Events are fired for many things that happen in Minecraft or in the mod. For example: the `RegistryEvent` is fired when you can safely register stuff on both NeoForge and Fabric.
+
+For a collection of available events, take a look at the [`events` package](https://github.com/Command17/EnchantedBookLib/tree/main/common/src/main/java/com/github/command17/enchantedbooklib/api/events) or in the client [`events` package](https://github.com/Command17/EnchantedBookLib/tree/main/common/src/main/java/com/github/command17/enchantedbooklib/api/client/events).
 
 ## Registering Listeners
 
